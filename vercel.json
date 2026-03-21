@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd fronteed &.&& npm install && npm run build",
+  "outputDirectory": "fronteen/dist",
+  "rwrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
